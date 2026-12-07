@@ -1,0 +1,53 @@
+{
+ "tag": "both",
+ "adapter": "adapters/n21-lora-both",
+ "config": {
+  "model_id": "Qwen/Qwen3-0.6B",
+  "contracts": [
+   "tool",
+   "sql"
+  ],
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "target_modules": "all-linear",
+  "lr": 0.0002,
+  "epochs": 1.0,
+  "effective_batch": 8,
+  "batch_size": null,
+  "max_length": 1536,
+  "warmup_steps": 10,
+  "seed": 21,
+  "max_rows": null,
+  "out": "adapters/n21-lora-both",
+  "data": null,
+  "mask": "last"
+ },
+ "trainable_params": 10092544,
+ "rows": 1407,
+ "train_min": 22.4,
+ "final_loss": 0.0007,
+ "runs": {
+  "tool-zero": {
+   "pass1": 0.9889,
+   "pass_k": 0.9833,
+   "format": 1.0,
+   "tokens_per_solved": 3434,
+   "n_tasks": 60
+  },
+  "sql-few": {
+   "pass1": 0.7333,
+   "pass_k": 0.6333,
+   "format": 1.0,
+   "tokens_per_solved": 694,
+   "n_tasks": 60
+  },
+  "sql-zero": {
+   "pass1": 0.9722,
+   "pass_k": 0.9667,
+   "format": 1.0,
+   "tokens_per_solved": 298,
+   "n_tasks": 60
+  }
+ }
+}

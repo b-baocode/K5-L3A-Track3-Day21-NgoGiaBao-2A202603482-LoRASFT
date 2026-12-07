@@ -1,0 +1,9 @@
+
+[1m== Kiểm tra ==[0m
+  supervised tokens: [1m1194 / 1194 (100.0%)[0m
+  supervised text starts: [1m'<|im_start|>system\nBạn là Trợ lý Vận hàn'[0m
+  supervised text ends with <|im_end|>: [1mTrue[0m
+  tool results supervised?: [1mTrue[0m
+  eval prompt is a prefix of the training text: [1mTrue[0m
+  per mode: [1m{'decision': 37, 'all-assistant': 106, 'everything': 1194}[0m
+  whole-trajectory render: turns whose inference prompt is a prefix: [1m1/4[0m

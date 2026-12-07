@@ -1,0 +1,187 @@
+
+
+[1m== train ('tool',) · r=16 α=32 lr=0.0002 epochs=1.0 → adapters/n21-lora ==[0m
+
+device: NVIDIA GeForce RTX 4050 Laptop GPU: Ampere+ → bf16
+
+dataset: {"read": 1058, "after_verdict_filter": 782, "after_dedupe": 727, "rows": 1040, "tokens": 1118648, "supervised_tokens": 34400, "supervised_share": 0.0308}
+
+
+
+D:\ai20k\LAB\labday21\K5-L3A-Track3-Day21-NgoGiaBao-2A202603482-LoRASFT\.venv\Lib\site-packages\transformers\modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+
+
+trainable params: 10,092,544 / 606,142,464 (1.67%)
+
+
+
+
+                                               
+{'loss': '0.682', 'grad_norm': '3.885', 'learning_rate': '8e-05', 'epoch': '0.03846'}
+
+
+
+
+                                                
+{'loss': '0.4313', 'grad_norm': '3.182', 'learning_rate': '0.00018', 'epoch': '0.07692'}
+
+
+
+
+                                                
+{'loss': '0.2281', 'grad_norm': '1.522', 'learning_rate': '0.0001995', 'epoch': '0.1154'}
+
+
+
+
+                                                
+{'loss': '0.1102', 'grad_norm': '1.086', 'learning_rate': '0.0001972', 'epoch': '0.1538'}
+
+
+
+
+                                                
+{'loss': '0.05611', 'grad_norm': '0.5489', 'learning_rate': '0.0001934', 'epoch': '0.1923'}
+
+
+
+
+                                                
+{'loss': '0.01748', 'grad_norm': '0.3769', 'learning_rate': '0.0001879', 'epoch': '0.2308'}
+
+
+
+
+                                                
+{'loss': '0.01394', 'grad_norm': '0.423', 'learning_rate': '0.0001809', 'epoch': '0.2692'}
+
+
+
+
+                                                
+{'loss': '0.02072', 'grad_norm': '0.1581', 'learning_rate': '0.0001725', 'epoch': '0.3077'}
+
+
+
+
+                                                
+{'loss': '0.016', 'grad_norm': '0.1399', 'learning_rate': '0.0001629', 'epoch': '0.3462'}
+
+
+
+
+                                                
+{'loss': '0.01268', 'grad_norm': '0.2452', 'learning_rate': '0.0001522', 'epoch': '0.3846'}
+
+
+
+
+                                                
+{'loss': '0.007618', 'grad_norm': '0.6273', 'learning_rate': '0.0001407', 'epoch': '0.4231'}
+
+
+
+
+                                                
+{'loss': '0.001553', 'grad_norm': '0.2183', 'learning_rate': '0.0001284', 'epoch': '0.4615'}
+
+
+
+
+                                                
+{'loss': '0.002402', 'grad_norm': '0.1077', 'learning_rate': '0.0001156', 'epoch': '0.5'}
+
+
+
+
+                                                
+{'loss': '0.001268', 'grad_norm': '0.2139', 'learning_rate': '0.0001026', 'epoch': '0.5385'}
+
+
+
+
+                                                
+{'loss': '0.0004114', 'grad_norm': '0.02086', 'learning_rate': '8.955e-05', 'epoch': '0.5769'}
+
+
+
+
+                                                
+{'loss': '0.01973', 'grad_norm': '2.235', 'learning_rate': '7.666e-05', 'epoch': '0.6154'}
+
+
+
+
+                                                
+{'loss': '0.01368', 'grad_norm': '0.8895', 'learning_rate': '6.416e-05', 'epoch': '0.6538'}
+
+
+
+
+                                                
+{'loss': '0.01255', 'grad_norm': '0.0568', 'learning_rate': '5.228e-05', 'epoch': '0.6923'}
+
+
+
+
+                                                
+{'loss': '0.002328', 'grad_norm': '0.05302', 'learning_rate': '4.122e-05', 'epoch': '0.7308'}
+
+
+
+
+                                                 
+{'loss': '0.002571', 'grad_norm': '0.1658', 'learning_rate': '3.116e-05', 'epoch': '0.7692'}
+
+
+
+
+                                                 
+{'loss': '0.001186', 'grad_norm': '0.02144', 'learning_rate': '2.229e-05', 'epoch': '0.8077'}
+
+
+
+
+                                                 
+{'loss': '0.005056', 'grad_norm': '0.3002', 'learning_rate': '1.474e-05', 'epoch': '0.8462'}
+
+
+
+
+                                                 
+{'loss': '0.00127', 'grad_norm': '0.01921', 'learning_rate': '8.645e-06', 'epoch': '0.8846'}
+
+
+
+
+                                                 
+{'loss': '0.002345', 'grad_norm': '0.04079', 'learning_rate': '4.118e-06', 'epoch': '0.9231'}
+
+
+
+
+                                                 
+{'loss': '0.001806', 'grad_norm': '0.1718', 'learning_rate': '1.231e-06', 'epoch': '0.9615'}
+
+
+
+
+                                                 
+{'loss': '0.004148', 'grad_norm': '0.01173', 'learning_rate': '3.427e-08', 'epoch': '1'}
+
+
+                                                 
+{'train_runtime': '921.7', 'train_samples_per_second': '1.128', 'train_steps_per_second': '0.141', 'train_loss': '0.06417', 'epoch': '1'}
+
+
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+saved adapter → D:\ai20k\LAB\labday21\K5-L3A-Track3-Day21-NgoGiaBao-2A202603482-LoRASFT\adapters\n21-lora  (15.4 min)
+
+
+
+rows 1040 · supervised 3.1% of tokens · 10,092,544 trainable params · 15.4 min
+
+Loss giảm chưa nói lên điều gì. Bước 3 mới trả lời: model có làm đúng task trên dev không?
+
