@@ -4,7 +4,7 @@ Tên nhóm: cá nhân (nhóm 1 người) · Lớp: L3A · Repo: K5-L3A-Track3-Da
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Ngô Gia Bảo (trưởng nhóm) | 2A202603482 | làm toàn bộ bài (CP1–CP4) | chưa |
+| 1 | Ngô Gia Bảo (trưởng nhóm) | 2A202603482 | làm toàn bộ bài (CP1–CP4) | có |
 
 # Cá nhân
 
