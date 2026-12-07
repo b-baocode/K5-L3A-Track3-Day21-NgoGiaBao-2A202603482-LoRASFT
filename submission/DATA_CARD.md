@@ -1,18 +1,11 @@
 # Data card · chỉ cho đường tự do
 
-Nhóm đi đường LogiX thì bỏ qua file này. Viết ngắn, mỗi ô 1–3 câu.
+**Không áp dụng.** Bài này đi đường LogiX (dữ liệu và benchmark có sẵn trong repo), không mang dữ liệu hay benchmark riêng.
+Theo README, nhóm đi đường LogiX bỏ qua file này. Tóm tắt dữ liệu đã dùng, để tiện tra cứu:
 
-## Dữ liệu train
-- Nguồn: [điền: tự viết / trajectory N19 của nhóm / dataset công khai (link) / sinh bằng model nào]
-- License, quyền dùng: [điền: license, hoặc vì sao nhóm được phép dùng]
-- Số example → số row: [số] → [số] · token p50 / p95: [số] / [số] · share được tính loss: [số]
-- Đã làm sạch gì, bỏ gì, vì sao: [viết]
-
-## Benchmark
-- Đo cái gì, vì sao quan trọng với nhóm: [viết]
-- Nguồn và số item: [điền] · scorer: [điền] · ngưỡng PASS: [điền]
-- Vì sao benchmark là held-out: [viết: tách theo group nào, overlap exact / near / group = [số] / [số] / [số]]
-- Scorer có thể sai ở đâu (đúng mà bị chấm sai, sai mà vẫn qua): [viết]
-
-## Regression
-- Đo thứ gì không được train: [điền: LogiX SQL / benchmark khác / không có, và vì sao]
+- **Dữ liệu train:** `data/trajectories.jsonl` (pool N19, synthetic, LogiX-VN là công ty hư cấu; mô tả trong `data/README.md`).
+  1058 trajectory → 782 PASS theo checker → 727 sau khử trùng → 1040 row tool-call (mỗi quyết định một row); 3.1% token mang loss.
+  Chi tiết config và số dòng: REPORT §2, `results/train_meta.json`.
+- **Benchmark:** 60 dev task mỗi contract trong `data/tasks.jsonl`, tách theo `task_id` (script `assert` không có task dev nào vào train);
+  chấm bằng checker đọc state cuối của SQLite (tool) và so tập kết quả (SQL). Xem REPORT §3.
+- **Regression:** LogiX SQL (contract không được train). Xem REPORT §3 và phần Bonus.
